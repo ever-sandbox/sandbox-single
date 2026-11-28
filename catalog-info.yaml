@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sandbox-single
+  title: sandbox-single
+  description: Serviço único de aceitação do Hermes (target root).
+  annotations:
+    github.com/project-slug: ever-sandbox/sandbox-single
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/plataforma-hermes
+  system: hermes
