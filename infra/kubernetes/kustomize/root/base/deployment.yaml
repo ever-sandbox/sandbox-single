@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: servico
+  labels: {app: servico}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: servico}
+  template:
+    metadata:
+      labels: {app: servico}
+    spec:
+      securityContext: {runAsNonRoot: true}
+      containers:
+        - name: servico
+          image: ghcr.io/ever-sandbox/servico-root
+          ports:
+            - containerPort: 8080
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          resources:
+            requests: {cpu: 50m, memory: 128Mi}
+            limits: {memory: 256Mi}
