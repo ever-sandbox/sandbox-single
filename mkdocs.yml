@@ -1,0 +1,9 @@
+site_name: sandbox-single
+site_description: Serviço único de aceitação do Hermes
+repo_url: https://github.com/ever-sandbox/sandbox-single
+edit_uri: edit/main/docs/
+plugins:
+  - techdocs-core
+nav:
+  - Visão geral: index.md
+  - Operação: operacao.md
