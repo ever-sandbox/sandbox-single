@@ -17,12 +17,9 @@ ciclo:
       producao: true          # exige candidata (rc) e aprovação de outra pessoa
       aprovadores: []         # vazio = aprovadores padrão da org
 
-  entrega:
-    pausar: [dev]           # TEMPORÁRIO: corta laço de promoção (bug do engine em target na raiz)
-
 seguranca:
   nivel: wood            # wood | bronze | silver | gold
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
 engine:
-  ref: hermes/v0.9.0
+  ref: hermes/v0.9.1
