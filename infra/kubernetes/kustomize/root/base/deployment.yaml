@@ -14,7 +14,7 @@ spec:
       securityContext: {runAsNonRoot: true}
       containers:
         - name: servico
-          image: ghcr.io/ever-sandbox/servico-root
+          image: ghcr.io/ever-sandbox/root
           ports:
             - containerPort: 8080
           securityContext:
