@@ -1,7 +1,7 @@
 alvo: root
 assinada: false
-commit: 8aceb9bfe5bcaa5594edd53ccaf4e13f64010e54
-digest: sha256:32cf281bb5fde3b1024c3b273e5eaa189320047a04ea801ec81266c5d01c26c7
-execucao: https://github.com/ever-sandbox/sandbox-single/actions/runs/46172948589
+commit: e471ae8e3cea7d5cb8e70daa276a2451cedaa859
+digest: sha256:3962f5806344e27410e054a0613b3eccbf4cecdcfc8b16a691fbd01ddaf3a817
+execucao: https://github.com/ever-sandbox/sandbox-single/actions/runs/46177460953
 imagem: ghcr.io/ever-sandbox/servico-root
 versao: 0.1.0
