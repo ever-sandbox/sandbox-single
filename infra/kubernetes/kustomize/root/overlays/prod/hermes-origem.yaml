@@ -1,0 +1,7 @@
+alvo: root
+assinada: false
+candidata: 1
+commit: f4163a4daa6ed6f4bd4a73f7605edfc16febcdcb
+digest: sha256:d1c3e2ed43af913a2cbf93d4f7b1a6f35026f170f311e02a3ffee00c1fa5f581
+execucao: https://github.com/ever-sandbox/sandbox-single/actions/runs/46162139280
+imagem: ghcr.io/ever-sandbox/servico-root
