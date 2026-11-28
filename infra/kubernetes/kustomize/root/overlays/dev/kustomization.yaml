@@ -1,6 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 images:
-- digest: sha256:a0adf37ee94f8d53e1bc4ca69d99bba23fe1f73d866f8901351299bcad6fe123
+- digest: sha256:0daec62569b367d61fcbd2961d64715558e77d3be6af7de177cf50f43d1e7e1e
   name: ghcr.io/ever-sandbox/servico-root
 kind: Kustomization
 resources:
