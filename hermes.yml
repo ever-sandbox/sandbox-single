@@ -6,6 +6,8 @@ produto: servico
 
 ciclo:
   canais: [pull_request, merge_main]
+  entrega:
+    pausar: [homolog]
   ambientes:
     - nome: dev
       automatico: true
