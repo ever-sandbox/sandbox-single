@@ -1,0 +1,10 @@
+# Candidata gerada pelo Hermes. Imutável depois do merge (REL001).
+alvos:
+  root:
+    digest: sha256:4687bf9bd7ef13804b82123fec5f81a0b07b28d4080daf45ac142c2f32bb5195
+    imagem: ghcr.io/ever-sandbox/root
+    versao: 0.2.1
+candidata: 6
+commit: fb16beed0cc97ace81a3ffa22e4a0719364aa8a2
+de: homolog
+para: prod
