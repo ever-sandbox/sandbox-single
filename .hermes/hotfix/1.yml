@@ -1,0 +1,16 @@
+# Registro de hotfix gerado pelo Hermes. Só posmortem_url pode ser preenchido.
+alvos:
+  root:
+    digest: sha256:f056edd0c76bc9d9575b46cb01dff5ccf195165cdf038510e8161c019ade12a3
+    imagem: ghcr.io/ever-sandbox/root
+    versao: 0.3.0
+ambiente: prod
+commit: 54f230dd61d67a7b53fcf585cb64c69ebc0d04de
+criado_em: '2026-11-30T00:44:39Z'
+declarante: rosthansilva
+hotfix: 1
+incidente: INC-1
+motivo: 'fix: health informa o hotfix [INC-1]'
+posmortem_ate: '2026-12-02T00:44:39Z'
+posmortem_url: ''
+pr: 160
