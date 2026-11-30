@@ -12,5 +12,5 @@ hotfix: 1
 incidente: INC-1
 motivo: 'fix: health informa o hotfix [INC-1]'
 posmortem_ate: '2026-12-02T00:44:39Z'
-posmortem_url: ''
+posmortem_url: https://wiki.example.com/posmortem/inc-1
 pr: 160
