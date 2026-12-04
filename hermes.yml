@@ -8,7 +8,7 @@ ciclo:
   canais: [pull_request, merge_main, hotfix_pr]
   hotfix:                   # ADR 0020: correção urgente direto para prod
     declarantes: [rosthansilva]
-    aprovadores: [rosthansilva]
+    aprovadores: [rosthansilva, rosthan-linux]
     posmortem_horas: 48
     exigir_incidente: true
   entrega:
