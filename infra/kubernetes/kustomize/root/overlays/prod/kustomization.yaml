@@ -1,6 +1,6 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 images:
-- digest: sha256:f056edd0c76bc9d9575b46cb01dff5ccf195165cdf038510e8161c019ade12a3
+- digest: sha256:44f417806bbb401cdbfd2b4b59c4273e3ea8ec994ea861bfeea06579e13ba43d
   name: ghcr.io/ever-sandbox/root
 kind: Kustomization
 resources:
