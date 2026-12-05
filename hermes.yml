@@ -24,6 +24,10 @@ ciclo:
       producao: true          # exige candidata aceita (UAT) e aprovação de outra pessoa
       aprovadores: []         # vazio = aprovadores padrão da org
 
+alvos:
+  smoke:
+    root: {porta: 8080, caminho: /health, contem: ok}
+
 seguranca:
   nivel: wood            # wood | bronze | silver | gold
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
