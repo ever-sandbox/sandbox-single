@@ -1,0 +1,2 @@
+# arquivo de teste: chave falsa para validar o gate de segredos (não é credencial real)
+api_key = "zq8Xv2LmP4tR7wYk9NbC3dHs6JfQ1uEa"
