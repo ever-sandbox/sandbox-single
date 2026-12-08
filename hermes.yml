@@ -34,7 +34,3 @@ seguranca:
 
 engine:
   ref: hermes/v0.41.0
-
-# Garantias trunk-based (ADR 0035): teste do modo block no sandbox.
-trunk:
-  modo: block
