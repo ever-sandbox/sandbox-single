@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Changelog do target root (ADR 0037 do Hermes). O Argo CD roda estes changeSets num Job
+     PreSync, antes da aplicação nova subir. ChangeSets sem "context": valem em todos os
+     ambientes. Um changeSet que já está na main não muda mais: a correção é um changeSet novo. -->
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+  <changeSet id="001-pedido" author="sandbox-single">
+    <createTable tableName="pedido">
+      <column name="id" type="bigint" autoIncrement="true">
+        <constraints primaryKey="true" nullable="false"/>
+      </column>
+      <column name="cliente" type="varchar(120)">
+        <constraints nullable="false"/>
+      </column>
+      <column name="criado_em" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP">
+        <constraints nullable="false"/>
+      </column>
+    </createTable>
+    <rollback>
+      <dropTable tableName="pedido"/>
+    </rollback>
+  </changeSet>
+
+  <!-- Expandir: coluna nova que aceita nulo, compatível com a versão anterior da aplicação. -->
+  <changeSet id="002-pedido-valor" author="sandbox-single">
+    <addColumn tableName="pedido">
+      <column name="valor_centavos" type="bigint"/>
+    </addColumn>
+    <rollback>
+      <dropColumn tableName="pedido" columnName="valor_centavos"/>
+    </rollback>
+  </changeSet>
+</databaseChangeLog>

@@ -32,5 +32,12 @@ seguranca:
   nivel: wood            # wood | bronze | silver | gold
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
+# Migrações de banco (ADR 0037 do Hermes): ligar depois da release do engine que constrói,
+# assina e promove a imagem ghcr.io/ever-sandbox/root-banco. O valor de imagem_base sai dessa
+# release; até lá o bloco fica comentado (o schema atual ainda não aceita imagem_base).
+# banco:
+#   modo: aplicar
+#   imagem_base: <TBD>
+
 engine:
   ref: hermes/v0.41.0
