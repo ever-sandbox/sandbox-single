@@ -5,6 +5,3 @@ images:
 kind: Kustomization
 resources:
 - ../../base
-- banco.yaml
-components:
-- ../../../../components/liquibase
