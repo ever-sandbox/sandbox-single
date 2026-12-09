@@ -32,5 +32,11 @@ seguranca:
   nivel: wood            # wood | bronze | silver | gold
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
+# Migrações de banco (ADR 0037 do Hermes): o Argo CD roda o Liquibase num Job PreSync antes da
+# aplicação. imagem_base é o FROM da imagem de migração ghcr.io/ever-sandbox/root-banco.
+banco:
+  modo: aplicar
+  imagem_base: ghcr.io/ever-sandbox/hermes-liquibase:0.42.0
+
 engine:
   ref: hermes/v0.42.0
