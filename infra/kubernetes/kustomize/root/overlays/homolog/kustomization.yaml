@@ -4,7 +4,7 @@ components:
 images:
 - digest: sha256:60739c66936b9ec174a2eddcd57b57b9dfcc66328afb9a2ef73c2ec2527d9ae0
   name: ghcr.io/ever-sandbox/root
-- digest: sha256:bcb18cc77d9a79264388b55819b727704d35b48c321ccd97182087875aae1400
+- digest: sha256:91a3ae9e3430d34aaec0b4f6a99a017011edbf1fe17f56a84fe3d14bf357c479
   name: ghcr.io/ever-sandbox/root-banco
 kind: Kustomization
 resources:
