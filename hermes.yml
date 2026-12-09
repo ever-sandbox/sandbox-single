@@ -39,4 +39,4 @@ banco:
   imagem_base: ghcr.io/ever-sandbox/hermes-liquibase:0.42.0
 
 engine:
-  ref: hermes/v0.43.1
+  ref: hermes/v0.43.3
