@@ -1,10 +1,12 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
+components:
+- ../../../../components/liquibase
 images:
-- digest: sha256:85b690d48324f1b54bc921233e65eb90ec88f12acd793c3ae2f4edfad0a3b1d5
+- digest: sha256:c0bacf33044955eeb50ced4f19da9b01466b6f1568d59b1af93c7c02bd74d051
   name: ghcr.io/ever-sandbox/root
+- digest: sha256:1fd5ba7fb1dc8eb69f6aceb108554d5f484d68a3a04ef216e3a6f9f1fe17116f
+  name: ghcr.io/ever-sandbox/root-banco
 kind: Kustomization
 resources:
 - ../../base
 - banco.yaml
-components:
-- ../../../../components/liquibase
