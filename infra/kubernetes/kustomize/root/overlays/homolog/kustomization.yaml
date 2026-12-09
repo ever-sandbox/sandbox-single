@@ -5,7 +5,7 @@ images:
 - digest: sha256:5c81115b252e950e963003608a3fcc3a403d5016da4177a2162b358666757983
   name: ghcr.io/ever-sandbox/root
   newName: ghcr.io/ever-sandbox/sandbox-single/root
-- digest: sha256:080fb8d14359a74e9423a7d09ea76fba7943279941011e256a71e8f37fd980c4
+- digest: sha256:e3bbcf2f68e89c6efdce6bbb6fd5919b66c5b5e8c06297e4310714be0521a3e1
   name: ghcr.io/ever-sandbox/root-banco
   newName: ghcr.io/ever-sandbox/sandbox-single/root-banco
 kind: Kustomization
