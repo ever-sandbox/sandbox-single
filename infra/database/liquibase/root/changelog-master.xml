@@ -34,4 +34,13 @@
       <dropColumn tableName="pedido" columnName="valor_centavos"/>
     </rollback>
   </changeSet>
+
+  <!-- Ensaio do ADR 0037: SQL inválido de propósito (tabela inexistente). O PreSync falha, a
+       sincronização para e a versão anterior da aplicação continua no ar. Será revertido. -->
+  <changeSet id="003-pedido-indice-quebrado" author="sandbox-single">
+    <sql>CREATE INDEX pedido_cliente_idx ON pedido_que_nao_existe (cliente);</sql>
+    <rollback>
+      <sql>DROP INDEX IF EXISTS pedido_cliente_idx;</sql>
+    </rollback>
+  </changeSet>
 </databaseChangeLog>
