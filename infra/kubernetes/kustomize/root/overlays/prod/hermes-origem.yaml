@@ -1,12 +1,12 @@
 alvo: root
 assinada: false
 banco:
-  digest: sha256:bcb18cc77d9a79264388b55819b727704d35b48c321ccd97182087875aae1400
+  digest: sha256:809b9055f11b336a15299b4b1cd3e87459dd0d7cb1041bf164d4c30bd6481dd2
   imagem: ghcr.io/ever-sandbox/root-banco
-candidata: 10
-commit: e15efbff33ccf07aa498b5a2db93dda278dd59db
+candidata: 11
+commit: eff2bde611f3ecfda1d4bed9fa654d0ca685f067
 digest: sha256:60739c66936b9ec174a2eddcd57b57b9dfcc66328afb9a2ef73c2ec2527d9ae0
-execucao: https://github.com/ever-sandbox/sandbox-single/actions/runs/48203346232
+execucao: https://github.com/ever-sandbox/sandbox-single/actions/runs/48307422747
 hash_conteudo: sha256:8c7daec7cd73166b317b865ef304455683abe3fa81e7e070a9dab1710f4b7b3d
 imagem: ghcr.io/ever-sandbox/root
-versao: 0.4.0
+versao: 0.5.0
