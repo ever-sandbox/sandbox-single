@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Changelog do target root (ADR 0037 do Hermes). O Argo CD roda estes changeSets num Job
      PreSync, antes da aplicação nova subir. ChangeSets sem "context": valem em todos os
-     ambientes. Um changeSet que já está na main não muda mais: a correção é um changeSet novo. -->
+     ambientes. Um changeSet que já está na main não muda mais: a correção é um changeSet novo.
+     Expandir e contrair: o PreSync roda antes da versão nova, então cada changeSet precisa
+     funcionar com a versão que ainda está no ar; apagar o que ela lê vai no label "pos". -->
 <databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
