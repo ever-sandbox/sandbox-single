@@ -13,6 +13,9 @@ ciclo:
     exigir_incidente: true
   entrega:
     pausar: []
+  implantacao:              # ADR 0031: espera o Argo CD postar o GitHub Deployment antes de seguir
+    confirmar: true
+    prazo_minutos: 15
   ambientes:
     - nome: dev
       automatico: true
@@ -33,10 +36,10 @@ seguranca:
   modo: block              # observe | warn | block (secrets e compliance sempre bloqueiam)
 
 # Migrações de banco (ADR 0037 do Hermes): o Argo CD roda o Liquibase num Job PreSync antes da
-# aplicação. imagem_base é o FROM da imagem de migração ghcr.io/ever-sandbox/root-banco.
+# aplicação. imagem_base é o FROM da imagem de migração ghcr.io/ever-sandbox/sandbox-single/root-banco (v0.44+).
 banco:
   modo: aplicar
   imagem_base: ghcr.io/ever-sandbox/hermes-liquibase:0.42.0
 
 engine:
-  ref: hermes/v0.43.4
+  ref: hermes/v0.46.1
