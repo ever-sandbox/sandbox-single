@@ -5,6 +5,9 @@ metadata:
   labels: {app: servico}
 spec:
   replicas: 1
+  # Rollout que não fica pronto falha em 5 min (o padrão do Kubernetes é 10): com o Liquibase, a
+  # falha (DPL001) precisa aparecer dentro do prazo_minutos da confirmação (engine v0.46.3).
+  progressDeadlineSeconds: 300
   selector:
     matchLabels: {app: servico}
   template:
